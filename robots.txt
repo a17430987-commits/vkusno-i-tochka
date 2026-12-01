@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://a17430987-commits.github.io/vkusno-i-tochka/sitemap.xml
