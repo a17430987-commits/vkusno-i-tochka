@@ -6,6 +6,73 @@
 <meta name="theme-color" content="#fbf7f0">
 <meta name="description" content="Вкусно и Точка — 1200+ проверенных рецептов домашней еды за 20–40 минут из доступных продуктов.">
 <title>Вкусно и Точка — домашняя еда за 30 минут</title>
+<link rel="canonical" href="https://a17430987-commits.github.io/vkusno-i-tochka/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Вкусно и Точка">
+<meta property="og:title" content="Вкусно и Точка — домашняя еда за 30 минут">
+<meta property="og:description" content="1200+ проверенных рецептов с пошаговыми фото. Готовьте домашнюю еду за 20–40 минут из доступных продуктов.">
+<meta property="og:url" content="https://a17430987-commits.github.io/vkusno-i-tochka/">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:image" content="https://a17430987-commits.github.io/vkusno-i-tochka/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Вкусно и Точка — домашняя еда за 30 минут">
+<meta name="twitter:description" content="1200+ проверенных рецептов с пошаговыми фото для занятых людей.">
+<meta name="twitter:image" content="https://a17430987-commits.github.io/vkusno-i-tochka/og-image.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://a17430987-commits.github.io/vkusno-i-tochka/#website",
+      "url": "https://a17430987-commits.github.io/vkusno-i-tochka/",
+      "name": "Вкусно и Точка",
+      "description": "Платформа с проверенными рецептами домашней еды за 20–40 минут из доступных продуктов.",
+      "inLanguage": "ru",
+      "publisher": { "@id": "https://a17430987-commits.github.io/vkusno-i-tochka/#organization" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://a17430987-commits.github.io/vkusno-i-tochka/#organization",
+      "name": "Вкусно и Точка",
+      "url": "https://a17430987-commits.github.io/vkusno-i-tochka/"
+    },
+    {
+      "@type": "Recipe",
+      "name": "Паста с томатами, базиликом и песто",
+      "description": "Быстрый вегетарианский ужин: паста с черри, базиликом и песто за 25 минут.",
+      "image": "https://a17430987-commits.github.io/vkusno-i-tochka/og-image.jpg",
+      "author": { "@id": "https://a17430987-commits.github.io/vkusno-i-tochka/#organization" },
+      "datePublished": "2026-12-01",
+      "prepTime": "PT10M",
+      "cookTime": "PT15M",
+      "totalTime": "PT25M",
+      "recipeYield": "4 порции",
+      "recipeCategory": "Ужин",
+      "recipeCuisine": "Домашняя кухня",
+      "keywords": "паста с томатами, рецепт за 25 минут, быстрый ужин",
+      "nutrition": { "@type": "NutritionInformation", "calories": "420 ккал" },
+      "recipeIngredient": [
+        "400 г пасты фарфале",
+        "300 г томатов черри",
+        "2 ст. ложки песто базилика",
+        "1 пучок свежего базилика",
+        "2 зубчика чеснока",
+        "2 ст. ложки оливкового масла",
+        "Соль и чёрный перец по вкусу"
+      ],
+      "recipeInstructions": [
+        { "@type": "HowToStep", "name": "Отварите пасту", "text": "Отварите пасту в подсоленной воде до состояния аль денте, отлейте полстакана воды от варки." },
+        { "@type": "HowToStep", "name": "Обжарьте черри", "text": "Разогрейте оливковое масло, обжарьте чеснок и разрезанные черри 5–7 минут до мягкости." },
+        { "@type": "HowToStep", "name": "Смешайте с песто", "text": "Добавьте песто и пасту, влейте немного воды от варки и перемешайте до шелковистого соуса." },
+        { "@type": "HowToStep", "name": "Подавайте", "text": "Посыпьте свежим базиликом, приправьте перцем и подавайте тёплой." }
+      ],
+      "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "128", "bestRating": "5" }
+    }
+  ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -117,6 +184,15 @@ p{margin:0}
 .save-btn.is-saved{background:var(--terra);border-color:var(--terra);color:#fff}
 .save-btn svg{fill:none;stroke:currentColor;stroke-width:1.8}
 .save-btn.is-saved svg{fill:currentColor}
+.recipe-details{margin-top:26px;border-top:1px solid var(--line);padding-top:18px}
+.recipe-details summary{cursor:pointer;font-weight:700;color:var(--green);list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.recipe-details summary::-webkit-details-marker{display:none}
+.recipe-details summary::after{content:"+";font-size:1.4rem;color:var(--terra);line-height:1}
+.recipe-details[open] summary::after{content:"−"}
+.recipe-details-inner{padding-top:14px;color:var(--muted);font-size:.9rem}
+.recipe-details-inner ul,.recipe-details-inner ol{margin:0;padding-left:20px}
+.recipe-details-inner li+li{margin-top:6px}
+.recipe-details-inner h4{margin:14px 0 8px;font-family:Nunito,sans-serif;color:var(--green);font-size:.98rem}
 .steps-grid{display:grid;gap:14px}
 .step-card{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:26px 24px;transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease}
 .step-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d9c9b6}
@@ -301,8 +377,29 @@ p{margin:0}
             <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 4.5A1.5 1.5 0 0 1 7.5 3h9A1.5 1.5 0 0 1 18 4.5V21l-6-4-6 4V4.5Z" stroke-linejoin="round"/></svg>
             <span id="saveLabel">Сохранить</span>
           </button>
-          <a class="btn btn-ghost" href="#how">Открыть шаги готовки →</a>
+          <a class="btn btn-ghost" href="#recipeDetails" id="showRecipe">Ингредиенты и шаги →</a>
         </div>
+        <details class="recipe-details" id="recipeDetails">
+          <summary>Ингредиенты и пошаговое приготовление</summary>
+          <div class="recipe-details-inner">
+            <h4>Ингредиенты</h4>
+            <ul>
+              <li>400 г пасты фарфале</li>
+              <li>300 г томатов черри</li>
+              <li>2 ст. ложки песто базилика</li>
+              <li>1 пучок свежего базилика</li>
+              <li>2 зубчика чеснока</li>
+              <li>2 ст. ложки оливкового масла, соль и чёрный перец</li>
+            </ul>
+            <h4>Как готовить</h4>
+            <ol>
+              <li>Отварите пасту в подсоленной воде до состояния аль денте, отлейте полстакана воды от варки.</li>
+              <li>Разогрейте оливковое масло, обжарьте чеснок и разрезанные черри 5–7 минут до мягкости.</li>
+              <li>Добавьте песто и пасту, влейте немного воды от варки и перемешайте до шелковистого соуса.</li>
+              <li>Посыпьте свежим базиликом, приправьте перцем и подавайте тёплой.</li>
+            </ol>
+          </div>
+        </details>
       </div>
     </article>
   </div>
@@ -460,6 +557,10 @@ p{margin:0}
       return;
     }
     form.classList.add('is-done');
+  });
+
+  document.getElementById('showRecipe').addEventListener('click',function(){
+    document.getElementById('recipeDetails').open=true;
   });
 
   document.getElementById('year').textContent=String(new Date().getFullYear());
